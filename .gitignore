@@ -36,3 +36,8 @@
 docker-compose.override.yml
 nginx.dev.conf
 diagnose_assets.sh
+
+config/environments/production.rb
+docker-compose.yml
+nginx.conf
+
